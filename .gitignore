@@ -23,3 +23,6 @@ transactions/transactions_1.json
 
 
 /utils/transactions/transactions.json
+/.coverage
+/appEmployee/test_classes/.coverage
+/appSushi/test_classes/.coverage
